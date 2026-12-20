@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Tools for Video Editors | Subhan Motion</title>
+<meta name="description" content="Free browser-based tools for video editors and creators by Subhan Motion. Start with Color Lab: grade clips up to 60 seconds with wheels, curves, scopes and LUTs, and export up to 4K.">
+<meta name="theme-color" content="#fe1478">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Subhan Motion">
+<meta property="og:title" content="Free Tools for Video Editors | Subhan Motion">
+<meta property="og:description" content="Color Lab — a free online color grading tool for clips up to 60 seconds. Wheels, curves, scopes, LUTs, 4K export. Private: nothing is uploaded.">
+<meta property="og:url" content="https://motionsubhan-hue.github.io/Subhan-Motion/tools.html">
+<meta property="og:image" content="https://motionsubhan-hue.github.io/Subhan-Motion/assets/img/og-color-lab.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Tools for Video Editors | Subhan Motion">
+<meta name="twitter:description" content="Color Lab — free online color grading for clips up to 60 seconds. Export up to 4K.">
+<meta name="twitter:image" content="https://motionsubhan-hue.github.io/Subhan-Motion/assets/img/og-color-lab.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#fff;--card:#faf8f6;--text:#0f0d0c;--dim:#5d5853;--dimmer:#8d8781;--line:rgba(0,0,0,.09);--line2:rgba(0,0,0,.16);--pink:#fe1478;--pink2:#ff4d9d;--deep:#c8105f}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--text);font-family:'Plus Jakarta Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  a{color:inherit;text-decoration:none}
+  ::selection{background:var(--pink);color:#fff}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+  header{position:sticky;top:0;z-index:40;padding:14px 0;background:rgba(255,255,255,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:14px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.01em}
+  .brand img{width:28px;height:28px;object-fit:contain}
+  .links{display:flex;gap:26px;font-size:14.5px;color:var(--dim)}
+  .links a:hover,.links a.on{color:var(--pink)}
+  .links a.on{font-weight:700}
+  .cta{background:var(--text);color:#fff;padding:10px 18px;border-radius:99px;font-size:14px;font-weight:700;transition:background .2s}
+  .cta:hover{background:var(--pink)}
+  @media(max-width:760px){.links{display:none}}
+
+  .hero{padding:84px 0 40px;text-align:center}
+  .pill{display:inline-block;border:1px solid var(--line2);border-radius:99px;padding:7px 15px;font-size:12.5px;color:var(--dim);background:var(--card)}
+  h1{font-size:clamp(34px,5.4vw,58px);font-weight:800;letter-spacing:-.03em;line-height:1.06;margin:22px auto 0;max-width:760px}
+  h1 em{font-style:normal;color:var(--pink)}
+  .lead{max-width:560px;margin:18px auto 0;color:var(--dim);font-size:16.5px;line-height:1.7}
+
+  .feature{display:grid;grid-template-columns:1.05fr .95fr;gap:0;margin:34px 0 22px;border:1px solid var(--line);border-radius:28px;background:var(--card);overflow:hidden}
+  .feature .copy{padding:44px 42px;display:flex;flex-direction:column;justify-content:center}
+  .badge{align-self:flex-start;background:rgba(254,20,120,.1);color:var(--deep);font-size:12px;font-weight:800;padding:6px 12px;border-radius:99px;letter-spacing:.02em}
+  .feature h2{font-size:clamp(26px,3.4vw,38px);font-weight:800;letter-spacing:-.025em;margin:16px 0 10px}
+  .feature p{color:var(--dim);line-height:1.7;font-size:15.5px}
+  .ticks{list-style:none;margin:20px 0 26px;display:grid;grid-template-columns:1fr 1fr;gap:9px 16px;font-size:14px;font-weight:600}
+  .ticks li::before{content:'✓';color:var(--pink);font-weight:800;margin-right:8px}
+  .btn{display:inline-flex;align-items:center;gap:8px;align-self:flex-start;background:linear-gradient(180deg,var(--pink2),var(--deep));color:#fff;font-weight:700;padding:15px 26px;border-radius:99px;box-shadow:0 10px 26px -10px rgba(254,20,120,.7);transition:transform .2s,box-shadow .2s}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px -10px rgba(254,20,120,.85)}
+  .shot{position:relative;background:#0f1013;display:flex;align-items:center;justify-content:center;min-height:300px}
+  .shot img{width:100%;height:100%;object-fit:cover;object-position:left top;display:block}
+  @media(max-width:860px){.feature{grid-template-columns:1fr}.feature .copy{padding:30px 24px}.ticks{grid-template-columns:1fr}.shot{min-height:220px;order:-1}}
+
+  .row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:70px}
+  .mini{border:1px solid var(--line);border-radius:20px;padding:24px;background:#fff}
+  .mini b{display:block;font-size:16px;margin-bottom:6px}
+  .mini p{color:var(--dim);font-size:14px;line-height:1.6}
+  .mini .tag{display:inline-block;margin-bottom:12px;font-size:11.5px;font-weight:800;color:var(--dimmer);border:1px dashed var(--line2);border-radius:99px;padding:4px 10px}
+  @media(max-width:860px){.row{grid-template-columns:1fr}}
+  .ask{text-align:center;border:1px solid var(--line);border-radius:24px;padding:36px 24px;margin-bottom:70px;background:linear-gradient(180deg,#fff,#fff4f9)}
+  .ask h3{font-size:22px;font-weight:800;letter-spacing:-.02em}
+  .ask p{color:var(--dim);margin:8px auto 18px;max-width:480px}
+  footer{border-top:1px solid var(--line);padding:30px 0;color:var(--dimmer);font-size:13px}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+  footer a:hover{color:var(--pink)}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html"><img src="assets/img/logo.png" alt=""> Subhan Motion</a>
+    <nav class="links" aria-label="Main">
+      <a href="index.html#services">Services</a><a href="index.html#work">Work</a><a href="index.html#pricing">Pricing</a><a class="on" href="tools.html" aria-current="page">Free Tools</a>
+    </nav>
+    <a class="cta" href="https://wa.me/923062548373" target="_blank" rel="noopener">Get Started ↗</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <span class="pill">✦ Free · No sign-up · Private</span>
+    <h1>Free tools built by an editor, <em>for editors</em></h1>
+    <p class="lead">Everything runs in your browser. Your footage never leaves your device — open a tool, do the job, and get back to creating.</p>
+  </section>
+
+  <section class="wrap">
+    <article class="feature">
+      <div class="copy">
+        <span class="badge">NEW · FREE</span>
+        <h2>Color Lab</h2>
+        <p>Grade a clip the way you would in a pro suite — color wheels, curves, scopes and LUTs — then export it in MP4 or WebM, up to 4K. Built for clips up to 60 seconds.</p>
+        <ul class="ticks">
+          <li>Lift / Gamma / Gain / Offset</li><li>RGB + Hue curves</li>
+          <li>Waveform, Parade, Vectorscope</li><li>Secondary color picker</li>
+          <li>Load &amp; export .cube LUTs</li><li>One-click looks &amp; auto balance</li>
+        </ul>
+        <a class="btn" href="color-lab.html">Open Color Lab →</a>
+      </div>
+      <div class="shot"><img src="assets/img/color-lab-preview.jpg" alt="Color Lab: a clip being graded with color wheels and scopes" loading="lazy"></div>
+    </article>
+
+    <div class="row">
+      <div class="mini"><span class="tag">Coming soon</span><b>More tools on the way</b><p>New free tools will be added here over time — each one built around what editors actually need every day.</p></div>
+      <div class="mini"><span class="tag">Your idea</span><b>Tell me what you need</b><p>Missing a tool in your workflow? Send me the idea — the best ones get built and shared here for free.</p></div>
+      <div class="mini"><span class="tag">Private</span><b>Nothing is uploaded</b><p>Files are processed locally by your browser, so client footage stays on your machine.</p></div>
+    </div>
+
+    <div class="ask">
+      <h3>Need a pro to grade your full project?</h3>
+      <p>Color Lab is great for quick looks. For full-length edits, color grading and motion graphics, let’s talk.</p>
+      <a class="btn" href="https://wa.me/923062548373?text=Hi%20Subhan%2C%20I%20found%20you%20through%20your%20free%20tools." target="_blank" rel="noopener" style="display:inline-flex">Message Subhan ↗</a>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Subhan Motion</span><span><a href="index.html">Home</a> · <a href="https://www.instagram.com/subhanmotion/" target="_blank" rel="noopener">Instagram</a> · <a href="mailto:motionsubhan@gmail.com">Email</a></span></div></footer>
+</body>
+</html>
